@@ -36,6 +36,7 @@ O trabalho desenvolvido inclui:
 ## Como Executar
 1. Clone este repositório:
    ```bash
-   https://github.com/Zbienn/Java-GPS.git
+   git clone https://github.com/Zbienn/Java-GPS.git
+
 
 
