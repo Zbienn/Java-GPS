@@ -36,5 +36,6 @@ O trabalho desenvolvido inclui:
 ## Como Executar
 1. Clone este repositório:
    ```bash
-   git clone https://github.com/estsetubal-pa-2024-25/projeto-en-as_202101130.git
+   https://github.com/Zbienn/Java-GPS.git
+
 
