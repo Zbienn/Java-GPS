@@ -1,4 +1,4 @@
-# Projeto de Programação Avançada - AS_202101130
+# Java GPS
 
 
 ### Funções disponíveis:
@@ -37,3 +37,4 @@ O trabalho desenvolvido inclui:
 1. Clone este repositório:
    ```bash
    git clone https://github.com/estsetubal-pa-2024-25/projeto-en-as_202101130.git
+
