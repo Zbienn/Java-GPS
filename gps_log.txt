@@ -1,0 +1,96 @@
+Timestamp: 2024-12-16 22:33:00
+Functionality: Caminho mais curto entre Sesimbra e Cacém
+Details: Route: COI017 -> SES015
+  - Transport: bus, distance: 18.6
+Route: FOR026 -> COI017
+  - Transport: train, distance: 5.24
+Route: FOR026 -> ARR027
+  - Transport: walk, distance: 2.81
+Route: SEI024 -> ARR027
+  - Transport: walk, distance: 2.09
+Route: SEI024 -> CAIS019
+  - Transport: boat, distance: 8.15
+Route: CAIS019 -> ENT020
+  - Transport: train, distance: 4.0
+Route: ENT020 -> REB007
+  - Transport: train, distance: 7.13
+Route: QUE005 -> REB007
+  - Transport: train, distance: 2.62
+Route: CAC004 -> QUE005
+  - Transport: train, distance: 3.72
+
+Total distance: 54.360
+
+--------------------------------------------------
+Timestamp: 2024-12-16 22:33:16
+Functionality: Caminho mais curto entre Sesimbra e Cacém
+Details: Route: COI017 -> SES015
+  - Transport: bus, distance: 18.6
+Route: FOR026 -> COI017
+  - Transport: train, distance: 5.24
+Route: COR025 -> FOR026
+  - Transport: train, distance: 5.55
+Route: COR025 -> PRAG023
+  - Transport: train, distance: 4.04
+Route: PRAG023 -> ENT020
+  - Transport: train, distance: 8.04
+Route: ENT020 -> REB007
+  - Transport: train, distance: 7.13
+Route: QUE005 -> REB007
+  - Transport: train, distance: 2.62
+Route: CAC004 -> QUE005
+  - Transport: train, distance: 3.72
+
+Total distance: 54.940
+
+--------------------------------------------------
+Timestamp: 2024-12-16 22:33:20
+Functionality: Caminho mais curto entre Sesimbra e Cacém
+Details: Route: COI017 -> SES015
+  - Transport: bus, distance: 18.6
+Route: FOR026 -> COI017
+  - Transport: train, distance: 5.24
+Route: FOR026 -> ARR027
+  - Transport: walk, distance: 2.81
+Route: SEI024 -> ARR027
+  - Transport: walk, distance: 2.09
+Route: SEI024 -> CAIS019
+  - Transport: boat, distance: 8.15
+Route: CAIS019 -> ENT020
+  - Transport: train, distance: 4.0
+Route: ENT020 -> REB007
+  - Transport: train, distance: 7.13
+Route: QUE005 -> REB007
+  - Transport: train, distance: 2.62
+Route: CAC004 -> QUE005
+  - Transport: train, distance: 3.72
+
+Total distance: 54.360
+
+--------------------------------------------------
+Timestamp: 2025-01-18 11:05:29
+Functionality: Caminho mais curto entre Pinhal Novo e Coina
+Details: Route: COI017 -> PIN013
+  - Transport: train, distance: 13.43
+
+Total distance: 13,430
+
+--------------------------------------------------
+Timestamp: 2025-01-18 11:05:37
+Functionality: Caminho mais curto entre Pinhal Novo e Coina
+Details: Route: PAL018 -> PIN013
+  - Transport: train, distance: 6.91
+Route: PAL018 -> COI017
+  - Transport: train, distance: 13.34
+
+Total distance: 20,250
+
+--------------------------------------------------
+Timestamp: 2025-01-18 11:05:44
+Functionality: Caminho mais curto entre Pinhal Novo e Coina
+Details: Route: COI017 -> PIN013
+  - Transport: train, distance: 13.43
+
+Total distance: 13,430
+
+--------------------------------------------------
